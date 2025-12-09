@@ -1,0 +1,16 @@
+Carol Lee
+Email: carol.lee@example.com
+Phone: 555-123-4567
+
+Summary:
+AI Engineer with focus on computer vision and deep learning.
+
+Skills:
+Python, TensorFlow, PyTorch, OpenCV, Keras, Machine Learning, Deep Learning, NLP, Problem Solving, Teamwork
+
+Experience:
+- AI Engineer at VisionAI (2021-Present)
+- Research Assistant at AI Lab, University of Example (2019-2021)
+
+Education:
+M.Tech in AI & Data Science, University of Example

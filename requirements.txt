@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+pdfplumber
+python-docx
+spacy
+pyresparser
+nltk
+scikit-learn
+fuzzywuzzy
+python-Levenshtein
+py -m ensurepip --default-pip
+
